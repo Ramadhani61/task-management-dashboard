@@ -2,7 +2,7 @@
 
 Aplikasi **Task Management Dashboard** ini dibangun menggunakan **Next.js (App Router)** dan **TypeScript**
 
-Aplikasi ini berfungsi untuk menampilkan, menyaring, mengurutkan, serta menambahkan tugas pekerjaan (*tasks*) tim secara interaktif tanpa memerlukan database eksternal[cite: 5, 7].
+Aplikasi ini berfungsi untuk menampilkan, menyaring, mengurutkan, serta menambahkan tugas pekerjaan (*tasks*) tim secara interaktif tanpa memerlukan database eksternal
 
 Proyek ini dirancang dengan arsitektur yang bersih (*clean code*), pemisahan logika (*separation of concerns*), serta mengutamakan aspek optimasi performa UI/UX.
 
